@@ -31,7 +31,7 @@
 
 ---
 
-## 🆕 Novedades en la versión 2.0
+## 🆕 Novedades en la versión 1.0
 
 La v2.0 expande masivamente el firmware con **6 herramientas nuevas**, un **sistema completo de configuración WiFi** con teclado virtual, y varios extras de calidad de vida:
 
